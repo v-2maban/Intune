@@ -1,0 +1,32 @@
+{
+  "Rules": [
+    {
+      "SettingName": "IsApprovedManufacturer",
+      "Operator": "IsEquals",
+      "DataType": "Boolean",
+      "Operand": true,
+      "MoreInfoUrl": "https://www.manishbangia.com/how-to-create-custom-compliance-policy-in-intune",
+      "RemediationStrings": [
+        {
+          "Language": "en_US",
+          "Title": "Unapproved Hardware Manufacturer",
+          "Description": "Your device manufacturer is not on the corporate approved hardware list. Please contact IT Support."
+        }
+      ]
+    },
+    {
+      "SettingName": "IsApprovedModel",
+      "Operator": "IsEquals",
+      "DataType": "Boolean",
+      "Operand": true,
+      "MoreInfoUrl": "https://www.manishbangia.com/how-to-create-custom-compliance-policy-in-intune",
+      "RemediationStrings": [
+        {
+          "Language": "en_US",
+          "Title": "Unapproved Device Model",
+          "Description": "This hardware model or virtual machine is not approved for corporate access. Please contact IT Support."
+        }
+      ]
+    }
+  ]
+}
